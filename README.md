@@ -10,17 +10,25 @@ An interactive sales dashboard for Zentora Traders, a global distributor of cons
 - Power Query (data cleaning and transformation)
 - Data visualization in Excel
 
-## Key Features / KPIs
+📈 Key Insights
 
-- Total revenue tracked: **$645,223**
-- Gross profit tracked: **$264,483** (41% gross margin)
-- Average revenue per unit: **$5.28**
-- Country-wise sales analysis (top country by revenue: India, $97,002)
-- Regional comparisons and sales channel contributions
-- Monthly sales trends (peak month: September)
-- Interactive filters for exploring performance
+✅ Total Revenue: $6,45,223
 
-> KPI values are taken from the analysis documented in the `Insights` file in this repository.
+✅ Total Gross Profit: $2,96,384
+
+✅ Gross Profit Margin: 45.94%
+
+✅ Total Unit Sold: 6698
+
+✅ Total Orders: 2707
+
+✅ COGS: $3,48,838.93
+
+✅ Top 5 Countries by Sales: United Kingdom ($74K), Germany ($70K), France ($55K), Italy ($50K), Spain ($47K)
+
+✅ Revenue Share by Sales Channel: Online Store 40%, Corporate 28%, Retail Partners 18%, Marketplace 14%
+
+✅ Regional Contribution: Western Europe 31%, Central Europe 30%, Northern Europe 20%, Southern Europe 19%
 
 ## Repository Contents
 
@@ -47,6 +55,5 @@ An interactive sales dashboard for Zentora Traders, a global distributor of cons
 ## Author
 
 **Rahul Verma**
-
 - LinkedIn: https://www.linkedin.com/in/rv-oa3514227/
 - Email: rahul.nkg1@gmail.com
